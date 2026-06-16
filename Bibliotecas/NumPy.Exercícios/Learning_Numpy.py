@@ -42,8 +42,8 @@ print(np.identity(3))
 
 #TODO: Criando uma sequência com array np.arange()
 
-array_seq = np.arange(0,10)
-print(array_seq)
+array_sequencia = np.arange(0,10)
+print(array_sequencia)
 
 print()
 

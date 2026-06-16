@@ -4,7 +4,7 @@ ctk.set_appearance_mode("dark")  # dark, light ou system
 ctk.set_default_color_theme("blue")
 
 janela = ctk.CTk()
-janela.title("Meu App")
+janela.title("Meu Aplicativo")
 janela.geometry("400x300")
 
 label = ctk.CTkLabel(janela, text="Olá, Miguel!")
