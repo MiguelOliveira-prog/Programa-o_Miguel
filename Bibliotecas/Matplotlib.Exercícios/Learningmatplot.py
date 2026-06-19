@@ -1,6 +1,8 @@
 import matplotlib.pyplot as plt
 import numpy as np
 
+#Todo: Aprendendo Matplolib
+
 #? plot() pega valores de x e y e liga-os com uma linha
 #? plt.figure() faz o gráfico em uma figura
 
@@ -30,6 +32,9 @@ plt.plot(x, y, **line_style)
 plt.plot(x, y2, **line_style)
 
 plt.plot(x, y3, **line_style)
+
+#? plt.grid = Adiciona linhas de grade no gráfico
+plt.grid()
 
 #! fontsize = Tamanho da fonte, family = tipo de fonte, fontweight = modo da fonte
 #! color = cor da fonte
